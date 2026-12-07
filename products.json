@@ -1,0 +1,229 @@
+{
+  "channel": "영양단가표",
+  "handle": "@nutridanga2026",
+  "updatedAt": "2026-12-07",
+  "items": [
+    {
+      "id": "solgar-magnesium",
+      "episode": "마그네슘 1일 단가 분해",
+      "tag": "영수증 단가 분해",
+      "name": "솔가 마그네슘 위드 비타민B6 (250정)",
+      "priceBand": "1만 6천 원대 · 1정 약 64원",
+      "specs": [
+        "250정 대용량 기준 1정 약 64원대 실속 단가",
+        "마그네슘 + 비타민B6 복합 배합 (공개 영양정보 기준)",
+        "글루텐 프리 · 유리병 차광 보관 구조"
+      ],
+      "keywords": [
+        "마그네슘",
+        "솔가",
+        "비타민B6",
+        "단가",
+        "250정"
+      ],
+      "image": "./assets/solgar-magnesium_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhrSDxmDFA"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%2586%2594%25EA%25B0%2580%2520%25EB%25A7%2588%25EA%25B7%25B8%25EB%2584%25A4%25EC%258A%2598%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520B6%2520250%25EC%25A0%2595"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%2586%2594%25EA%25B0%2580%2520%25EB%25A7%2588%25EA%25B7%25B8%25EB%2584%25A4%25EC%258A%2598%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520B6%2520250%25EC%25A0%2595"
+        }
+      ]
+    },
+    {
+      "id": "ckd-rtg-omega3",
+      "episode": "오메가3 1점 후기 해부",
+      "tag": "1점 리뷰 해부",
+      "name": "종근당건강 혈행건강엔 알티지오메가3 비타민 ADE (60정)",
+      "priceBand": "1만 6천 원대 · 1캡슐 약 276원",
+      "specs": [
+        "rTG 형태 오메가3 + 지용성 비타민 A·D·E 복합",
+        "개별 PTP 포장으로 공기·습기 산패 위험 최소화",
+        "목 넘김 부담 줄인 소형 캡슐 설계"
+      ],
+      "keywords": [
+        "오메가3",
+        "알티지",
+        "rTG",
+        "종근당건강",
+        "PTP"
+      ],
+      "image": "./assets/ckd-rtg-omega3_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhr3QdTlam"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25EC%2595%258C%25ED%258B%25B0%25EC%25A7%2580%25EC%2598%25A4%25EB%25A9%2594%25EA%25B0%25803%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520ADE"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25EC%2595%258C%25ED%258B%25B0%25EC%25A7%2580%25EC%2598%25A4%25EB%25A9%2594%25EA%25B0%25803%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520ADE"
+        }
+      ]
+    },
+    {
+      "id": "ckd-vitaminc",
+      "episode": "필수 영양제 5종 1일 단가 랭킹",
+      "tag": "비선형 단가 랭킹",
+      "name": "종근당건강 프리미엄 비타C 1000플러스 (200정)",
+      "priceBand": "2만 2천 원대 · 1정 약 110원",
+      "specs": [
+        "200정 구성 기준 1일 1정 약 110원",
+        "비타민C 1,000mg 단일 고용량 포뮬러",
+        "개별 PTP 포장으로 습기·갈변 방지"
+      ],
+      "keywords": [
+        "비타민C",
+        "비타C",
+        "종근당건강",
+        "1000mg",
+        "단가"
+      ],
+      "image": "./assets/ckd-vitaminc_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhsaqEaIxg"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25ED%2594%2584%25EB%25A6%25AC%25EB%25AF%25B8%25EC%2597%2584%2520%25EB%25B9%2584%25ED%2583%2580C%25201000%25ED%2594%258C%25EB%259F%25AC%25EC%258A%25A4"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25ED%2594%2584%25EB%25A6%25AC%25EB%25AF%25B8%25EC%2597%2584%2520%25EB%25B9%2584%25ED%2583%2580C%25201000%25ED%2594%258C%25EB%259F%25AC%25EC%258A%25A4"
+        }
+      ]
+    },
+    {
+      "id": "lactofit-gold",
+      "episode": "유산균 복용 오해 팩트체크",
+      "tag": "오해 vs 팩트",
+      "name": "종근당건강 락토핏 생유산균 골드 대용량 180g (90포)",
+      "priceBand": "2만 9천 원대 · 1포 약 332원",
+      "specs": [
+        "90포 대용량 기준 1포 약 332원 실속 단가",
+        "유산균 + 프리바이오틱스 신바이오틱스 배합",
+        "물 없이 먹는 스틱 포 타입으로 복용 편의성 높음"
+      ],
+      "keywords": [
+        "유산균",
+        "락토핏",
+        "골드",
+        "종근당건강",
+        "프로바이오틱스"
+      ],
+      "image": "./assets/lactofit-gold_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhscdEm2Fg"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25EB%259D%25BD%25ED%2586%25A0%25ED%2595%258F%2520%25EC%2583%259D%25EC%259C%25A0%25EC%2582%25B0%25EA%25B7%25A0%2520%25EA%25B3%25A8%25EB%2593%259C"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%25A2%2585%25EA%25B7%25BC%25EB%258B%25B9%25EA%25B1%25B4%25EA%25B0%2595%2520%25EB%259D%25BD%25ED%2586%25A0%25ED%2595%258F%2520%25EC%2583%259D%25EC%259C%25A0%25EC%2582%25B0%25EA%25B7%25A0%2520%25EA%25B3%25A8%25EB%2593%259C"
+        }
+      ]
+    },
+    {
+      "id": "now-vitamind3k2",
+      "episode": "필수 영양제 5종 1일 단가 랭킹",
+      "tag": "비선형 단가 랭킹",
+      "name": "나우푸드 비타민 D-3 & K-2 1000IU (120캡슐)",
+      "priceBand": "1만 1천 원대 · 1캡슐 약 94원",
+      "specs": [
+        "120캡슐 기준 1일 1캡슐 약 94원 가성비",
+        "비타민D3 1,000IU + 비타민K2 45mcg 동시 배합",
+        "식물성 베지 캡슐 · 소형 크기로 목 넘김 간편"
+      ],
+      "keywords": [
+        "비타민D",
+        "비타민D3",
+        "K2",
+        "나우푸드",
+        "단가"
+      ],
+      "image": "./assets/now-vitamind3k2_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhsdRPSmUC"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EB%2582%2598%25EC%259A%25B0%25ED%2591%25B8%25EB%2593%259C%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520D3%2520K2%2520120%25EC%25A0%2595"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EB%2582%2598%25EC%259A%25B0%25ED%2591%25B8%25EB%2593%259C%2520%25EB%25B9%2584%25ED%2583%2580%25EB%25AF%25BC%2520D3%2520K2%2520120%25EC%25A0%2595"
+        }
+      ]
+    },
+    {
+      "id": "anguk-lutein",
+      "episode": "필수 영양제 5종 1일 단가 랭킹",
+      "tag": "비선형 단가 랭킹",
+      "name": "안국건강 아이원 루테인 미니 100 (60캡슐)",
+      "priceBand": "1만 원대 · 1캡슐 약 175원",
+      "specs": [
+        "60캡슐 기준 1일 1캡슐 약 175원",
+        "초소형 미니 캡슐로 목 넘김 부담 최소화",
+        "개별 PTP 포장으로 위생·휴대 보관 용이"
+      ],
+      "keywords": [
+        "루테인",
+        "안국건강",
+        "아이원",
+        "미니캡슐",
+        "눈영양제"
+      ],
+      "image": "./assets/anguk-lutein_cutout.png",
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jhshIVBLGu"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%2595%2588%25EA%25B5%25AD%25EA%25B1%25B4%25EA%25B0%2595%2520%25EC%2595%2584%25EC%259D%25B4%25EC%259B%2590%2520%25EB%25A3%25A8%25ED%2585%258C%25EC%259D%25B8%2520%25EB%25AF%25B8%25EB%258B%2588%2520100"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%2595%2588%25EA%25B5%25AD%25EA%25B1%25B4%25EA%25B0%2595%2520%25EC%2595%2584%25EC%259D%25B4%25EC%259B%2590%2520%25EB%25A3%25A8%25ED%2585%258C%25EC%259D%25B8%2520%25EB%25AF%25B8%25EB%258B%2588%2520100"
+        }
+      ]
+    }
+  ]
+}
